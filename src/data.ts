@@ -61,12 +61,12 @@ export const projects: Project[] = [
     repo: "https://github.com/yashvskothari/Python-ChatBot.git",
   },
   {
-    title: "CampusConnect",
+    title: "Gigverse",
     desc: "A full-stack student gig marketplace that connects students with part-time jobs, freelance opportunities, internships, and campus services through secure authentication, real-time applications, and a modern, responsive user experience.",
-    img: "https://cdn.jsdelivr.net/gh/yashvskothari/Portfolio-assets/images/campus-connect.png",
-    alt: "CampusConnect website screenshot",
-    live: "https://campus-connect-free.vercel.app/",
-    repo: "https://github.com/yashvskothari/CampusConnect.git",
+    img: "https://cdn.jsdelivr.net/gh/yashvskothari/Portfolio-assets/images/gig-verse.png",
+    alt: "Gigverse website screenshot",
+    live: "https://gig-verse-free.vercel.app/",
+    repo: "https://github.com/yashvskothari/GigVerse.git",
   },
   {
     title: "Eternal Bharat",
