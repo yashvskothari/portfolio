@@ -34,13 +34,27 @@ export function Skills() {
     <Section id="skills" title="Skills">
       <div className="grid gap-5 sm:grid-cols-2">
         {skills.map((s, i) => (
-          <Reveal key={s.name} delay={(i % 2) * 100} className="glass glass-hover p-5" style={{ "--w": `${s.level}%` } as React.CSSProperties}>
+          <Reveal
+            key={s.name}
+            delay={(i % 2) * 100}
+            className="glass glass-hover p-5"
+            style={{ "--w": `${s.level}%` } as React.CSSProperties}
+          >
             <div className="mb-3 flex items-center justify-between">
-              <h3 className="font-medium">{s.name}</h3>
-              <span className="text-xs text-emerald-300/80">{s.level}%</span>
+              <h3 className="font-medium tracking-tight text-white">{s.name}</h3>
+              <span className="rounded-full border border-teal-300/20 bg-teal-400/10 px-2.5 py-0.5 text-xs font-medium text-teal-200">
+                {s.level}%
+              </span>
             </div>
-            <div className="h-2 overflow-hidden rounded-full bg-white/10" role="progressbar" aria-valuenow={s.level} aria-valuemin={0} aria-valuemax={100} aria-label={s.name}>
-              <div className="bar-fill h-full rounded-full bg-gradient-to-r from-emerald-600 to-emerald-200" />
+            <div
+              className="h-2 overflow-hidden rounded-full bg-white/[0.08] ring-1 ring-inset ring-white/5"
+              role="progressbar"
+              aria-valuenow={s.level}
+              aria-valuemin={0}
+              aria-valuemax={100}
+              aria-label={s.name}
+            >
+              <div className="bar-fill h-full rounded-full bg-gradient-to-r from-emerald-500 via-teal-300 to-cyan-400 shadow-[0_0_12px_rgba(45,212,191,0.35)]" />
             </div>
           </Reveal>
         ))}

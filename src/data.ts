@@ -30,16 +30,17 @@ export const nav = [
 ] as const;
 
 export const skills = [
-  { name: "HTML5", level: 90 },
-  { name: "CSS3", level: 60 },
-  { name: "JavaScript(ES6+)", level: 75 },
-  { name: "React", level: 70 },
-  { name: "Node.js", level: 40 },
+  { name: "React", level: 70},
+  { name: "Node.js", level: 50 },
   { name: "Express.js", level: 42 },
-  { name: "Version Control", level: 74 },
-  { name: "Power BI", level: 80 },
+  { name: "Version Control", level: 80 },
+  { name: "JavaScript(ES6+)", level: 75 },
   { name: "SQL", level: 55 },
   { name: "C/C++", level: 70 },
+  { name: "Python", level: 65 },
+  { name: "Java", level: 45 },
+  { name: "Power BI", level: 80 },
+
 ];
 
 export interface Project {
